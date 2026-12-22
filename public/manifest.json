@@ -1,0 +1,40 @@
+{
+  "id": "/",
+  "name": "Band Wars",
+  "short_name": "Band Wars",
+  "description": "5v5 sun-baked harbor survival arena. Snatch wristband points by touch, climb shipping containers, claim Bonus Crates, and complete the Tower Run.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#c9962c",
+  "background_color": "#23211e",
+  "lang": "en",
+  "categories": ["games", "action"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Band Wars: Tower Rush",
+  "description": "Top-down neon cyber-city HTML5 canvas arena game with bracelet point clashes, freeze mechanics, and base respawns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
